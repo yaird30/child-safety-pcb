@@ -5,9 +5,13 @@ A hardware-only warning system (no microcontroller) that detects a child left in
 ![The assembled board](images/board_assembled.jpg)
 
 ## Demo
-[![Demo: door event, warning, then alarm](images/demo.gif)](media/demo.mp4)
+![Demo: door event, warning, then alarm](images/demo.gif)
 
-[Watch the full video with sound](media/demo.mp4) (42 s). What happens:
+Full video, 42 s, with sound:
+
+https://github.com/user-attachments/assets/cec8000b-a814-4f8c-afee-43efe7ac2a5e
+
+What happens:
 
 | Time | Event |
 |---|---|
