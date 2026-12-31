@@ -2,7 +2,25 @@
 
 A hardware-only warning system (no microcontroller) that detects a child left in a parked car. It was the final project of an Electrical Engineering lab course at Braude College, built with my lab partner Ido. The course version was wire-wrapped; I turned it into a real two-layer PCB.
 
-![3D render of the board](images/child_safety_3d.png)
+![The assembled board](images/board_assembled.jpg)
+
+## Demo
+[![Demo: door event, warning, then alarm](images/demo.gif)](media/demo.mp4)
+
+[Watch the full video with sound](media/demo.mp4) (42 s). What happens:
+
+| Time | Event |
+|---|---|
+| 0:07 | Weight is turned up: CHILD lights |
+| 0:09 | Temperature is turned up: HOT lights |
+| 0:11 | First DOOR press (driver gets in). DOOR stays lit for about 11 s, the long timer described [below](#verification-and-what-it-missed) |
+| 0:26 | Second DOOR press (driver gets out): WARN 1 lights |
+| 0:38 | ALARM blinks and the buzzer sounds |
+| 0:40 | RESET stops the alarm |
+
+| Enclosure | Bare board, front | Bare board, back |
+|---|---|---|
+| ![Printed enclosure](images/case_closed.jpg) | ![Bare board front](images/board_bare_front.jpg) | ![Bare board back](images/board_bare_back.jpg) |
 
 ## What it does
 The board combines three inputs: weight on the child seat, driver door events and cabin temperature. Depending on the scenario it lights a warning, starts a blinking alarm, or sounds the buzzer when the cabin is hot. Potentiometers stand in for the weight and temperature sensors.
@@ -42,9 +60,15 @@ Bugs found on the bench:
 
 **Lesson:** clean ERC and DRC reports mean the board matches the schematic. They do not mean the circuit is right.
 
+## Enclosure
+![Exploded 3D render of the enclosure](images/case_exploded_render.jpg)
+
+3D-printed in PLA. An opening on the side leaves the test points reachable with a scope probe.
+
 ## Repository
 - `hardware/`: KiCad project, schematic PDF, BOM, Gerbers, generator scripts
 - `simulation/`: ngspice scenarios and results
+- `media/`: demo video
 - `case/`: 3D-printed PLA enclosure (STL and 3MF)
 
 **If you build this revision,** apply the switch fix above first. Never connect USB and the bench supply together.
