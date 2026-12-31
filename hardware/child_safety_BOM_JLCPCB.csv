@@ -1,0 +1,44 @@
+Comment,Designator,Footprint,Quantity,Manufacturer Part,LCSC Part #
+Buzzer 5V,BZ1,Buzzer_12x9.5RM7.6,1,Active buzzer 5V 12mm,C96093
+100u,C1,CP_Radial_D6.3mm_P2.50mm,1,Electrolytic 100u 16V,C51018314
+10u,"C2,C5,C7",CP_Radial_D5.0mm_P2.00mm,3,Electrolytic 10u 16V,C43799
+10n,"C3,C6,C8",C_Disc_D5.0mm_W2.5mm_P5.00mm,3,Ceramic 10n 50V,C94713
+1u,C4,C_Disc_D5.0mm_W2.5mm_P5.00mm,1,Ceramic 1u 50V,C94708
+150p,C9,C_Disc_D5.0mm_W2.5mm_P5.00mm,1,Ceramic 150p 50V,C2832509
+100n,"C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20",C_Disc_D5.0mm_W2.5mm_P5.00mm,11,Ceramic 100n 50V,C254085
+LED_Red,"D1,D3",LED_D5.0mm,2,5mm LED Red,C2895492
+LED_Yellow,D2,LED_D5.0mm,1,5mm LED Yellow,C2895494
+LED_Blue,D4,LED_D5.0mm,1,5mm LED Blue,C2895496
+LED_Green,D5,LED_D5.0mm,1,5mm LED Green,C2895548
+LED_Amber,D6,LED_D5.0mm,1,5mm LED Amber,C6631145
+1N4148,D7,D_DO-35_SOD27_P7.62mm_Horizontal,1,1N4148,C402212
+USB_C (5V in),J1,USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,1,"GCT USB4125-GF-A (USB-C power-only, 6P)",C3151650
+BENCH 5V IN,J2,PinHeader_1x02_P2.54mm_Vertical,1,Pin header 1x02 2.54mm,C32713268
+2N7000,Q1,TO-92_Inline,1,2N7000,C9114
+1k,"R1,R2,R3",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,3,Resistor 1k 1/4W,C2903245
+10k,"R4,R5,R7,R8,R11,R14",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,6,Resistor 10k 1/4W,C2903232
+1M,R6,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,Resistor 1M 1/4W,C2903250
+510k,R9,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,Resistor 510k 1/4W,C119382
+220,"R10,R13",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,2,Resistor 220 1/4W,C127220
+68k,R12,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,Resistor 68k 1/4W,C714033
+680,"R15,R16,R17",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,3,Resistor 680 1/4W,C119320
+5.1k,"R18,R19",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,2,Resistor 5.1k 1/4W,C714010
+10k WEIGHT,RV1,Potentiometer_Alps_RK09K_Single_Vertical,1,Alps RK09K1130A5R 10k linear,C209779
+10k TEMP,RV2,Potentiometer_Alps_RK09K_Single_Vertical,1,Alps RK09K1130A5R 10k linear,C209779
+ON/OFF,SW1,SW_CK_JS202011CQN_DPDT_Straight,1,C&K JS202011CQN,C221663
+DOOR,SW2,SW_PUSH_6mm,1,Tactile switch 6x6mm THT,C183624
+RESET,SW3,SW_PUSH_6mm,1,Tactile switch 6x6mm THT,C183624
+ADC START,SW4,SW_PUSH_6mm,1,Tactile switch 6x6mm THT,C183624
+ADC CLK,TP1,TestPoint_Keystone_5005-5009_Compact,1,Keystone 5005 (red),C2906763
+DOOR P,TP2,TestPoint_Keystone_5005-5009_Compact,1,Keystone 5005 (red),C2906763
+WARN 1,TP3,TestPoint_Keystone_5005-5009_Compact,1,Keystone 5005 (red),C2906763
+WARN 2,TP4,TestPoint_Keystone_5005-5009_Compact,1,Keystone 5005 (red),C2906763
+HOT,TP5,TestPoint_Keystone_5005-5009_Compact,1,Keystone 5005 (red),C2906763
+GND,"TP6,TP7",TestPoint_Keystone_5005-5009_Compact,2,Keystone 5006 (black),C2906764
+LM339N,U1,DIP-14_W7.62mm,1,LM339N,C725324
+NE555P,"U2,U6,U8",DIP-8_W7.62mm,3,NE555P,C46749
+74HCT74,"U3,U7",DIP-14_W7.62mm,2,SN74HCT74N,C1523182
+74HCT08,U4,DIP-14_W7.62mm,1,SN74HCT08N,C273646
+74HCT04,U5,DIP-14_W7.62mm,1,SN74HCT04N,C50939
+DIP-20 IC socket (ADC0804LCN inserted by hand),U9,DIP-20_W7.62mm,1,DIP-20 socket 2.54mm,C2328
+DIP-16 IC socket (74HC85 inserted by hand),"U10,U11",DIP-16_W7.62mm,2,DIP-16 socket 2.54mm,C5289487
